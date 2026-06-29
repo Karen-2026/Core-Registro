@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-RegistroApplication<registro>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.karen.registro.RegistroApplication",
+            "projectName": "registro",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
